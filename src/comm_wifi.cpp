@@ -42,7 +42,7 @@ void initWiFi() {
             wifiInitialized = true;
             sendTimeToSTM32();
             delay(3000);
-            initTelegramBot();
+            // initTelegramBot();
         } else {
             Serial.println("\n❌ Wi-Fi falhou");
             wifi_connected = false;

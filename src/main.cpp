@@ -3,22 +3,28 @@
 void setup() {
     Serial.begin(115200);
     delay(10000);
+    Serial.println("HMI ESP32-S3 Iniciado. 1");
     
     // 1. Inicializa a "Verdade" (RAM-Only)
     gh.begin();
+    Serial.println("HMI ESP32-S3 Iniciado. 2");
     
     // 2. Inicializa a UART com o STM32
     gh.setStorage(&storage_null);   // RAM-Only
     // NÃO chamar gh.loadAll() — não há o que carregar.
 
+    Serial.println("HMI ESP32-S3 Iniciado. 3");
+
     uart_protocol_set_accept_peer_callback(esp32_accept_peer);
     uart_protocol_set_foreign_callback(nullptr);   // ou publicar MQTT
     uart_protocol_set_command_callback(esp32_command_dispatcher);   // UI só lê o gh
     uart_protocol_init();
+    Serial.println("HMI ESP32-S3 Iniciado. 3");
     
     // 3. Registra o callback de controle (Service 6 e BLE)
 
     system_control_init();
+    Serial.println("HMI ESP32-S3 Iniciado. 4");
     
     // 4. Inicializa Apenas o Display (Hardware)
     Display::begin();
@@ -33,7 +39,7 @@ void loop() {
     handleWiFiLoop();
     handleMQTTLoop();
     handleBLELoop();
-    handleTelegramLoop();
+    // handleTelegramLoop();
     
     // Atualiza as variáveis do EEZ com os dados do gh
     update_ui_variables();

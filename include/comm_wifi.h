@@ -20,7 +20,7 @@ espwroom32 - Grown
 #include "ui/ui.h"
 #include "ui/vars.h"
 #include "ui/screens.h"
-#include "comm_telegram.h"
+// #include "comm_telegram.h"
 #include "uart_protocol.h"
 #include "greenhouse_instance.h" // Para atualizar o gh
 #include <time.h>

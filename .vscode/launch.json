@@ -12,8 +12,8 @@
             "type": "platformio-debug",
             "request": "launch",
             "name": "PIO Debug",
-            "executable": "/home/jcoli/develop/Platformio/projects/grow_esp32_S3_display_4_ble_wifi_telegram/.pio/build/esp32-s3-devkitc1-n16r8/firmware.elf",
-            "projectEnvName": "esp32-s3-devkitc1-n16r8",
+            "executable": "/home/jcoli/develop/Platformio/projects/grow_esp32_wroom_ble_wifi/.pio/build/esp32dev/firmware.elf",
+            "projectEnvName": "esp32dev",
             "toolchainBinDir": "/home/jcoli/.platformio/packages/toolchain-xtensa-esp-elf/bin",
             "internalConsoleOptions": "openOnSessionStart",
             "preLaunchTask": {
@@ -25,8 +25,8 @@
             "type": "platformio-debug",
             "request": "launch",
             "name": "PIO Debug (skip Pre-Debug)",
-            "executable": "/home/jcoli/develop/Platformio/projects/grow_esp32_S3_display_4_ble_wifi_telegram/.pio/build/esp32-s3-devkitc1-n16r8/firmware.elf",
-            "projectEnvName": "esp32-s3-devkitc1-n16r8",
+            "executable": "/home/jcoli/develop/Platformio/projects/grow_esp32_wroom_ble_wifi/.pio/build/esp32dev/firmware.elf",
+            "projectEnvName": "esp32dev",
             "toolchainBinDir": "/home/jcoli/.platformio/packages/toolchain-xtensa-esp-elf/bin",
             "internalConsoleOptions": "openOnSessionStart"
         },
@@ -34,8 +34,8 @@
             "type": "platformio-debug",
             "request": "launch",
             "name": "PIO Debug (without uploading)",
-            "executable": "/home/jcoli/develop/Platformio/projects/grow_esp32_S3_display_4_ble_wifi_telegram/.pio/build/esp32-s3-devkitc1-n16r8/firmware.elf",
-            "projectEnvName": "esp32-s3-devkitc1-n16r8",
+            "executable": "/home/jcoli/develop/Platformio/projects/grow_esp32_wroom_ble_wifi/.pio/build/esp32dev/firmware.elf",
+            "projectEnvName": "esp32dev",
             "toolchainBinDir": "/home/jcoli/.platformio/packages/toolchain-xtensa-esp-elf/bin",
             "internalConsoleOptions": "openOnSessionStart",
             "loadMode": "manual"
